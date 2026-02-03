@@ -14,7 +14,7 @@ with open(credentials_path, 'r') as f:
     project_id = credentials_data['project_id']
 
 # MySQL Configuration
-MYSQL_HOST = "34.124.118.219"  # Replace with your MySQL external IP
+MYSQL_HOST = ""  # Replace with your MySQL external IP
 MYSQL_USER = "usr"
 MYSQL_PASSWORD = "sofe4630u"
 MYSQL_DATABASE = "Readings"
